@@ -154,5 +154,21 @@
         "metadata": {
             "user_id": "user_8gbpg34ir"
         }
+    },
+    {
+        "timestamp": "2025-12-20T01:34:36.825474",
+        "user_message": "hi",
+        "bot_response": "Hi there! How can Lawn Buddies help you today?\n",
+        "metadata": {
+            "user_id": "user_p0r8k8oez"
+        }
+    },
+    {
+        "timestamp": "2025-12-20T01:34:49.933986",
+        "user_message": "I need price for lawn fertilization",
+        "bot_response": "We have two lawn fertilization plans:\n\n1.  **Basic Green Plan:** $49/month (up to 5,000 sq ft)\n    *   Includes: 6-step fertilization program, weed control, and seasonal aeration (spring only).\n2.  **Premium Lush Plan:** $79/month (up to 5,000 sq ft)\n    *   Includes: Everything in Basic Green, plus grub control, fungicide treatment, fall overseeding, and soil pH balancing.\n\nBoth plans are safe for pets after the application is dry (usually 1-2 hours).\n\nDo either of those sound like a good fit for your lawn?\n",
+        "metadata": {
+            "user_id": "user_p0r8k8oez"
+        }
     }
 ]

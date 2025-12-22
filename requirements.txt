@@ -4,3 +4,5 @@ google-generativeai
 faiss-cpu
 python-dotenv
 numpy
+
+gradio
